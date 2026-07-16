@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang ="en">
+<head>
+	<title>Skills And Service Exchange Hub</title>
+	<meta charset = "UTF-8">
+	<link rel="stylesheet" href="Order.css">
+</head>
+
+<body>
+	<nav class ="navbar">
+	
+	<div class="logo">
+		<h2>SkillHub</h2>
+	</div>
+
+	<a href="Index.html">Home</a>
+	<br>
+	<a href="Home.html">Welcome</a>
+	<br>
+	<a href="Services.html">Services</a>
+	<br>
+	</nav>
+	<h1>Order form</h1>
+
+<form id = "orderform">
+
+<table border = "1" cellpadding = "8">
+<tr>
+	<th>Item</th>
+	<th>Price</th>
+	<th>Quatity</th>
+	<th>Provider's Name</th>
+	<th>Bank Name and Account Number</th>
+</tr>
+
+<tr>
+	<td>Snacks</td>
+	<td>
+		<select id = "snack" onchange="calculateTotal()">
+			<option value="0">-- None --</option>
+			<option value = "26"> Doritos - R26</option>
+			<option value = "25"> Lays - R25</option>
+			<option value = "22"> Simba - R22</option>
+			<option value = "19"> NikNaks - R19</option>
+		</select>
+	</td>
+
+	<td>
+	<input type = "number" id = "snackQty" min = "1" value = "1" oninput="calculateTotal()">
+	</td>
+	
+	<td>
+		<p><b> Katlego</b> </p>
+	</td>
+
+	<td>
+		<p><b> FNB - 6100-0001 </b></P>
+	</td>
+	
+</tr>
+
+<tr>
+	<td>Beverages</td>
+	<td>
+		<select id = "beverages" onchange="calculateTotal()">
+			<option value="0">-- None --</option>
+			<option value = "27"> Coca Cola - R27</option>
+			<option value = "27"> Fanta Orange - R27</option>
+			<option value = "27"> Stoney - R27</option>
+			<option value = "27"> Sprite - R27</option>
+		</select>
+	</td>
+	
+	<td>	
+
+		<input type="number" id = "beverageQty"  min="1" value="1" oninput="calculateTotal()">
+	</td>
+
+	<td>
+		<p><b> Peter </b> </p>
+	</td>
+
+	<td>
+		<p><b> FNB - 6100-0025 </b></P>
+	</td>
+
+</tr>
+
+<tr>
+	<td>Braids</td>
+	<td>
+	<select id = "braidName" onchange="calculateTotal()">
+		<option value="0">-- None --</option>
+		<option value = "320">Straight Back - R320 </option>
+		<option value = "150">Cornrows - R150</option>
+            <option value = "700"> Knotless Braids - R700</option>
+            <option value = "1000">Bohemian Braids - R1 000</option>
+            <option value = "500">Fulani Braids - R500</option>
+            <option value = "850">Butterfly Locs - R850</option>
+            <option value = "750">Faux Locs - R750</option>
+            <option value = "500">Crochet Braids - R500</option>
+            <option value = "900">Goddess Braids - R900</option>
+            <option value = "700">Tribal Braids - R700</option>
+            <option value = "550">Lemonade Braids - R550</option>
+	</select>
+	</td>
+	
+	<td>
+		<input type="number" id = "braidQty"  min="1" value="1" oninput="calculateTotal()"> 
+	</td>
+
+
+	<td>
+		<p><b> Reabetswe</b> </p>
+	</td>
+
+	<td>
+		<p><b> FNB - 6180-2561 </b></P>
+	</td>
+
+</tr>
+
+<tr>
+	<td>Graphic Design</td>
+	<td>
+		<select id = "designName" onchange="calculateTotal()">
+		<option value="0">-- None --</option>
+		<option value = "250">Logo Design - R250</option>
+            <option value = "120">Business Card Design - R120</option>
+            <option value = "180">Flyer Design - R180</option>
+            <option value = "250">Poster Design - R250</option>
+            <option value = "150">Invitation Card Design - R150</option>
+            <option value = "180"> Banner - R180</option>
+            <option value = "150">CV Design - R150</option>
+            <option value = "100">Certificate Design - R100</option>
+            <option value = "250">Menu Design - R250</option>
+            <option value = "500">Brochure Design - R500</option>
+            <option value = "400">Presentation Design - R400</option>
+            <option value = "300">T-Shirt Design - R300</option>
+            <option value = "80">Photo Editing - R80 per photo</option>
+        </select>
+    </td>
+
+    <td>
+        <input type="number" id = "designQty"  min="1" value="1" oninput="calculateTotal()">
+    </td>
+
+	<td>
+		<p><b> Thabo</b> </p>
+	</td>
+
+	<td>
+		<p><b> FNB - 6860-5653 </b></P>
+	</td>
+
+</tr>
+
+
+<tr>
+	<td>Tutorial Session</td>
+	<td>
+		<select id = "tutorialName" onchange="calculateTotal()">
+			<option value="0">-- None --</option>
+			<option value = "120"> HTML & CSS - R120/hour</option>
+			<option value = "150"> Python - R150/hour</option>
+			<option value = "150"> Java - R150/hour</option>
+			<option value = "80"> Microsoft Word - R80/hour</option>
+			<option value = "100"> Microsoft Excel - R100/hour</option>
+			<option value = "80"> Microsoft PowerPoint - R80/hour</option>
+			<option value = "130"> Javascript - R130/hour</option>
+			<option value = "150"> C++ - R150/hour</option>
+		</select>
+	</td>
+	
+	<td>
+		<input type = "number" id = "tutorialQty"  min = "1" value = "1" oninput="calculateTotal()">
+	</td>
+
+	<td>
+		<p><b> Rearabile</b> </p>
+	</td>
+
+	<td>
+		<p><b> FNB - 8652-5632 </b></P>
+	</td>
+
+</tr>
+</table>
+
+<br><br>
+
+	<h2>Order Summary</h2>
+
+	<p id="snackOutput"></p>
+	<p id="beverageOutput"></p>
+	<p id="braidOutput"></p>
+	<p id="designOutput"></p>
+	<p id="tutorialOutput"></p>
+
+<hr>
+
+<h2 id = "totalCost"></h2>
+
+</form>
+
+<script src = "Script.js"> </script>
+</body>
+</html>
+
+
+

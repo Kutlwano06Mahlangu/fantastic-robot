@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registered Students</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+<h1>Registered Students</h1>
+
+<table border="1" cellpadding="10" cellspacing="0">
+
+    <thead>
+
+        <tr>
+            <th>Student Number</th>
+            <th>First Name</th>
+            <th>Surname</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Gender</th>
+            <th>Date of Birth</th>
+        </tr>
+
+    </thead>
+
+    <tbody id="studentTable">
+
+    </tbody>
+
+</table>
+
+<br>
+
+<button onclick="clearStorage()">
+    Delete All Students
+</button>
+
+<script src="LocalStorage.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<title>Create Account | Skills and Service Exchange Hub</title>
+
+	<link rel="stylesheet" href="Style.css">
+
+</head>
+
+<body>
+
+<header>
+
+	<div class="logo">
+	<h1>SkillHub</h1>
+	</div>
+
+	<nav>
+
+	<a href="Index.html">Home</a>
+
+	<a href="Services.html">Services</a>
+
+	<a href="Contact.html">Contact</a>
+
+	<a href="Login.html">Login</a>
+
+	</nav>
+
+</header>
+
+<section class="hero">
+
+	<h2>Create Your Student Account</h2>
+
+	<p> Join hundreds of students buying and selling services. </p>
+
+</section>
+
+<section class="formContainer">
+
+<form id="registerForm">
+
+	<h2>Student Registration</h2>
+
+	<label>First Name</label>
+
+	<input
+	type="text"
+	id="firstName"
+	placeholder="Enter first name">
+
+	<label>Surname</label>
+
+	<input
+	type="text"
+	id="surname"
+	placeholder="Enter surname">
+
+	<label>Student Number</label>
+
+	<input
+	type="text"
+	id="studentNumber"
+	placeholder="Enter student number">
+
+
+	<label>Email Address</label>
+
+	<input
+	type="email"
+	id="email"
+	placeholder="Enter email address">
+
+	<label>Phone Number</label>
+
+	<input
+	type="tel"
+	id="phone"
+	placeholder="Enter phone number">
+
+	<label>Gender</label>
+
+	<select id="gender">
+
+	<option value="">Select Gender</option>
+
+	<option>Male</option>
+
+	<option>Female</option>
+
+	<option>Prefer not to say</option>
+
+	</select>
+
+	<label>Date of Birth</label>
+
+	<input
+	type="date"
+	id="dob">
+
+	<label>Profile Picture</label>
+
+	<input
+	type="file"
+	id="profile">
+
+	<label>Password</label>
+
+	<input
+	type="password"
+	id="password"
+	placeholder="Create password">
+
+	<label>Confirm Password</label>
+
+	<input
+	type="password"
+	id="confirmPassword"	
+	placeholder="Confirm password">
+
+	<br><br>
+
+	<input
+	type="checkbox"
+	id="terms">
+
+	<label for="terms">
+
+	I agree to the Terms and Conditions.
+
+	</label>
+
+	<br><br>
+
+	<button
+	type="button"
+	onclick="registerUser()">
+
+	Create Account
+
+	</button>
+
+	</form>
+
+	<h3 id="message"></h3>
+
+	</section>
+
+	<script src= "Register.js"></script>
+
+</body>
+
+</html>
